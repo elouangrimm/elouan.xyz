@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juste Prix</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!--<h1>Le Juste Prix</h1>-->
+    <img style="height: 180px;" src="logo.png">
+
+    <table>
+        <tr style="height:220px">
+            <td><img alt="produit 1" class="products" id="img1" src="mystere.gif"></td>
+            <td><img alt="produit 2" class="products" id="img2" src="mystere.gif"></td>
+            <td><img alt="produit 3" class="products" id="img3" src="mystere.gif"></td>
+            <td><img alt="produit 4" class="products" id="img4" src="mystere.gif"></td>
+        </tr>
+        <tr>
+            <td>
+                <p class="product_name" id="product_name1" style="visibility:hidden"></p>
+            </td>
+            <td>
+                <p class="product_name" id="product_name2" style="visibility:hidden"></p>
+            </td>
+            <td>
+                <p class="product_name" id="product_name3" style="visibility:hidden"></p>
+            </td>
+            <td>
+                <p class="product_name" id="product_name4" style="visibility:hidden"></p>
+            </td>
+        </tr>
+        <tr id="inputs" style="visibility:hidden">
+            <td><input class="text_price" type="number" min="0.00" max="1000000.00" step="0.01" id="input1" placeholder="Prix 1... (€)" data-param="1"></td>
+            <td><input class="text_price" type="number" min="0.00" max="1000000.00" step="0.01" id="input2" placeholder="Prix 2... (€)" data-param="2"></td>
+            <td><input class="text_price" type="number" min="0.00" max="1000000.00" step="0.01" id="input3" placeholder="Prix 3... (€)" data-param="3"></td>
+            <td><input class="text_price" type="number" min="0.00" max="1000000.00" step="0.01" id="input4" placeholder="Prix 4... (€)" data-param="4"></td>
+        </tr>
+        <tr id="buttons_row" style="visibility: hidden;">
+            <td><button type="button" class="check_btn" onclick="check_answer(0)">Valider</button></td>
+            <td><button type="button" class="check_btn" onclick="check_answer(1)">Valider</button></td>
+            <td><button type="button" class="check_btn" onclick="check_answer(2)">Valider</button></td>
+            <td><button type="button" class="check_btn" onclick="check_answer(3)">Valider</button></td>
+        </tr>
+        <tr>
+            <td>
+                <p class="answer" id="answer1" style="visibility:hidden"></p>
+            </td>
+            <td>
+                <p class="answer" id="answer2" style="visibility:hidden"></p>
+            </td>
+            <td>
+                <p class="answer" id="answer3" style="visibility:hidden"></p>
+            </td>
+            <td>
+                <p class="answer" id="answer4" style="visibility:hidden"></p>
+            </td>
+        </tr>
+    </table>
+    <br>
+    <div id="controls">
+        <p id="lives"><b>20</b> essais restants...</p>
+        <br>
+        <div id="timer">00:00.00</div>
+        <br>
+        <button onclick="pick_random()" id="reload">Nouveaux Produits</button>
+    </div>
+
+    <div id="big-text" style="display: none;">
+        <div id="big-text-content">VOUS AVEZ GAGNÉ!!!</div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
